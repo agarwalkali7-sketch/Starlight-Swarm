@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Starlight Swarm</title>
+<link rel="stylesheet" href="./style.css">
+<script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+</head><body>
+<canvas id="c"></canvas>
+<div id="hud" class="hide"><span id="hT">60</span><span id="hS">0</span><span id="hC">0</span><span id="hH"></span></div>
+<button id="mute" class="ib" aria-label="Mute or unmute">🔊</button>
+<button id="pause" class="ib hide" aria-label="Pause">⏸</button>
+<div id="menu" class="panel"><h1>Starlight Swarm</h1>
+<button id="play" class="big">PLAY</button>
+<button id="openShop">Upgrades &amp; Ships</button>
+<div id="best"></div><div id="missions"></div><p class="hint" id="hint"></p></div>
+<div id="shop" class="panel hide"><h2>Upgrades <span id="sCoins"></span></h2><div id="shopList"></div><button id="closeShop">Back</button></div>
+<div id="over" class="panel hide"><h2 id="oTitle"></h2><p id="oStats"></p>
+<button id="revive">Revive Once (watch ad)</button><button id="dbl">2x Coins (watch ad)</button>
+<button id="again" class="big">PLAY AGAIN</button><button id="toShop">Upgrades &amp; Ships</button>
+<button id="overMenu" class="sec">Main Menu</button></div>
+<div id="pauseP" class="panel hide"><h2>Paused</h2><button id="resume" class="big">RESUME</button>
+<button id="pauseMenu" class="sec">Main Menu</button></div>
+<script type="module" src="./game.js"></script>
+</body></html>
